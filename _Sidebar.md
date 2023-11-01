@@ -1,11 +1,11 @@
-- <a href="#the-koboldcpp-faq-and-knowledgebase"
+- <strong><a href="#the-koboldcpp-faq-and-knowledgebase"
   id="toc-the-koboldcpp-faq-and-knowledgebase">The KoboldCpp FAQ and
-  Knowledgebase</a>
-  - <a href="#introduction" id="toc-introduction">Introduction</a>
+  Knowledgebase</a></strong>
+  - <strong><a href="#introduction" id="toc-introduction">Introduction</a></strong>
     - <a href="#what-is-koboldcpp" id="toc-what-is-koboldcpp">What is
       KoboldCpp?</a>
-  - <a href="#getting-an-ai-model-file"
-    id="toc-getting-an-ai-model-file">Getting an AI model file</a>
+  - <strong><a href="#getting-an-ai-model-file"
+    id="toc-getting-an-ai-model-file">Getting an AI model file</a></strong>
     - <a
       href="#what-models-does-koboldcpp-support-what-architectures-are-supported"
       id="toc-what-models-does-koboldcpp-support-what-architectures-are-supported">What
@@ -23,15 +23,15 @@
       id="toc-what-are-the-differences-between-the-different-files-for-each-model-do-i-need-them-all-which-quantization-f16-q4_0-q5_1">What
       are the differences between the different files for each model? Do I
       need them all? Which Quantization? F16? Q4_0? Q5_1?</a>
-  - <a href="#quick-start" id="toc-quick-start">Quick Start</a>
+  - <strong><a href="#quick-start" id="toc-quick-start">Quick Start</a></strong>
     - <a
       href="#how-do-i-get-started-with-koboldcpp-what-do-i-need-how-do-i-compile-koboldcpp-from-source-code"
       id="toc-how-do-i-get-started-with-koboldcpp-what-do-i-need-how-do-i-compile-koboldcpp-from-source-code">How
       do I get started with KoboldCpp? What do I need? How do I compile
       KoboldCpp from source code?</a>
-  - <a href="#koboldcpp-general-usage-and-troubleshooting"
+  - <strong><a href="#koboldcpp-general-usage-and-troubleshooting"
     id="toc-koboldcpp-general-usage-and-troubleshooting">KoboldCpp General
-    Usage and Troubleshooting</a>
+    Usage and Troubleshooting</a></strong>
     - <a
       href="#i-dont-want-to-use-the-gui-launcher.-how-to-use-the-command-lineterminal-with-extra-parameters-to-launch-koboldcpp"
       id="toc-i-dont-want-to-use-the-gui-launcher.-how-to-use-the-command-lineterminal-with-extra-parameters-to-launch-koboldcpp">I
@@ -161,8 +161,8 @@
     - <a href="#my-ggml-model-is-detected-as-the-wrong-typeversion"
       id="toc-my-ggml-model-is-detected-as-the-wrong-typeversion">My
       GGML model is detected as the wrong type/version</a>
-  - <a href="#kobold-lite-web-ui" id="toc-kobold-lite-web-ui">Kobold Lite
-    Web UI</a>
+  - <strong><a href="#kobold-lite-web-ui" id="toc-kobold-lite-web-ui">Kobold Lite
+    Web UI</a></strong>
     - <a href="#what-is-kobold-lite-how-do-i-use-it"
       id="toc-what-is-kobold-lite-how-do-i-use-it">What is Kobold
       Lite? How do I use it?</a>
@@ -260,8 +260,8 @@
       id="toc-where-can-i-find-the-source-code-for-kobold-lite-what-about-the-online-version">Where
       can I find the source code for Kobold Lite? What about the online
       version?</a>
-  - <a href="#koboldcpp-integrations"
-    id="toc-koboldcpp-integrations">KoboldCpp Integrations</a>
+  - <strong><a href="#koboldcpp-integrations"
+    id="toc-koboldcpp-integrations">KoboldCpp Integrations</a></strong>
     - <a
       href="#what-is-koboldai-united-how-to-use-koboldai-client-kobold-united"
       id="toc-what-is-koboldai-united-how-to-use-koboldai-client-kobold-united">What
